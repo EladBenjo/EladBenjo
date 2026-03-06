@@ -47,8 +47,8 @@ My work spans computer vision, NLP, and time-series forecasting. I care about th
 
 | Project | Stack | Description |
 |---|---|---|
-| [Fed Speeches NLP](https://github.com/EladBenjo/) | Transformers, ARIMA, Python | Sentiment extraction from 20+ years of Fed speeches for inflation forecasting |
-| [GDP Nowcasting](https://github.com/EladBenjo/) | statsmodels, pandas, R | Real-time GDP forecasting pipeline for the Israeli Ministry of Finance |
+| [Fed Speeches NLP](https://github.com/EladBenjo/fomc-forecasting) | Transformers, ARIMA, Python | Sentiment extraction from 20+ years of Fed speeches for inflation forecasting |
+| [GDP Nowcasting](https://github.com/EladBenjo/gdp-nowcasting-seminar) | statsmodels, pandas, R | Real-time GDP forecasting pipeline for the Israeli Ministry of Finance |
 
 ---
 
