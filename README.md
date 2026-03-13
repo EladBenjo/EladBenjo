@@ -8,9 +8,9 @@ My work spans computer vision, NLP, and time-series forecasting. I care about th
 
 ## 🔧 What I Build
 
-- **Document Intelligence & CV pipelines** — object detection (YOLOv8), spatial layout analysis, RAG-based retrieval
-- **NLP systems** — transformer-based sentiment extraction, econometric forecasting integration
-- **Time-series & forecasting** — real-world macro forecasting under economic constraints
+- **Document Intelligence & CV pipelines** — YOLOv8 object detection, spatial layout analysis (Shapely), structured extraction feeding RAG retrieval systems (production system at Compligenie)
+- **NLP & forecasting integration** — transformer-based sentiment extraction from large text corpora, combined with econometric models for macro forecasting
+- **Time-series & nowcasting** — Dynamic Factor Models, Kalman Filtering, and bridge models for real-time GDP prediction at the Israeli Ministry of Finance
 
 ---
 
@@ -47,8 +47,8 @@ My work spans computer vision, NLP, and time-series forecasting. I care about th
 
 | Project | Stack | Description |
 |---|---|---|
-| [Fed Speeches NLP](https://github.com/EladBenjo/fomc-forecasting) | Transformers, ARIMA, Python | Sentiment extraction from 20+ years of Fed speeches for inflation forecasting |
-| [GDP Nowcasting](https://github.com/EladBenjo/gdp-nowcasting-seminar) | statsmodels, pandas, R | Real-time GDP forecasting pipeline for the Israeli Ministry of Finance |
+| [Fed Speeches NLP](https://github.com/EladBenjo/fomc-forecasting) | Transformers, ARIMA, Web Scraping, Python | NLP pipeline extracting ~50K sentence-level sentiment scores from 20+ years of Fed speeches, integrated with econometric inflation forecasting |
+| [GDP Nowcasting](https://github.com/EladBenjo/gdp-nowcasting-seminar) | DFM, Kalman Filter, XGBoost, R | Real-time GDP nowcasting system built for the Israeli Ministry of Finance; achieved up to 73% RMSE reduction over random-walk baseline |
 
 ---
 
